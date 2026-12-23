@@ -1,0 +1,25 @@
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Uploaded documents and vector database
+backend/uploads/
+backend/faiss_index/
+
+# Docker
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

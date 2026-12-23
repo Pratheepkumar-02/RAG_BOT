@@ -1,0 +1,33 @@
+# Backend API
+fastapi
+uvicorn[standard]
+python-multipart
+
+# RAG Framework
+langchain
+langchain-classic
+langchain-community
+langchain-openai
+
+# Vector Database
+faiss-cpu
+
+# Document Processing
+pypdf
+python-docx
+
+# Web Scraping
+beautifulsoup4
+requests
+
+# Environment Variables
+python-dotenv
+
+#text-splitting library
+langchain-text-splitters
+
+#BM25 ranking library
+rank-bm25
+
+#cross-encoder library
+sentence-transformers

@@ -1,0 +1,8 @@
+# Frontend UI
+streamlit
+
+# API Communication
+requests
+
+# Environment Variables
+python-dotenv
